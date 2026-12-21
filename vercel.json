@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix client --include=dev --workspaces=false && npm ci --prefix server --include=dev --workspaces=false",
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    { "source": "/health", "destination": "/api/backend?endpoint=health" },
+    { "source": "/api/health", "destination": "/api/backend?endpoint=health" },
+    { "source": "/api/v1/:path*", "destination": "/api/backend?endpoint=v1/:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}

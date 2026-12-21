@@ -1,0 +1,17 @@
+{
+  "name": "frameforge-ai",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "server-install": "npm install --prefix server",
+    "server-build": "npm run build --prefix server",
+    "client-install": "npm install --prefix client",
+    "client-build": "npm run build --prefix client",
+    "dev": "node dev.mjs",
+    "build": "npm run server-build && npm run client-build",
+    "test": "node --test server/test/*.test.mjs"
+  }
+}

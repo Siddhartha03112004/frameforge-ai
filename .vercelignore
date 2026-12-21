@@ -1,0 +1,12 @@
+.qa
+.git
+server/test
+docs
+*.md
+client/public/assets/*.png
+client/src/assets/*.txt
+**/node_modules/**
+**/dist/**
+**/.env*
+**/*.log
+**/*.local
